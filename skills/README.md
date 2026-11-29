@@ -16,6 +16,9 @@ The existing seo-coding-ai-skills-v2 library covers code review/debugging, secur
 - seo-engineering — crawlability, indexability, metadata, schema, rendering and measurement.
 - agent-orchestration — bounded plans, tool routing, state, retry budgets and approval boundaries.
 
+## MAXIMO-authored extensions
+- maximo-aeo-operations — buyer prompt research, AI answer visibility, citations, competitor discovery, brand accuracy, crawler readiness, agent-facing documentation and referral attribution.
+
 ## Routing
 UI bug: repository-intelligence + frontend-engineering + debugging + testing.
 New product page: UX research + anti-slop UI + frontend + accessibility.
