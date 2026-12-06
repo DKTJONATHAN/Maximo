@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:42:36.528358+00:00",
+  "generated_at": "2026-12-06T17:53:43.384446+00:00",
   "period": {
     "start": "2026-11-06",
     "end": "2026-12-03"
@@ -26,76 +26,8 @@
   },
   "properties": [
     {
-      "property": "sc-domain:mauamarketplace.pages.dev",
-      "host": "mauamarketplace.pages.dev",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:mauamarketplace.pages.dev",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "http://www.jonathanmwaniki.co.ke/",
-      "host": "www.jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "http://www.jonathanmwaniki.co.ke/",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "https://accaforge.zandani.co.ke/",
-      "host": "accaforge.zandani.co.ke",
+      "property": "https://www.zandani.co.ke/",
+      "host": "www.zandani.co.ke",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -121,134 +53,68 @@
       "historical_error": null
     },
     {
-      "property": "http://jonathanmwaniki.co.ke/",
-      "host": "jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "http://jonathanmwaniki.co.ke/",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:jonathanmwaniki.co.ke",
-      "host": "jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:jonathanmwaniki.co.ke",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:accaforge.co.ke",
-      "host": "accaforge.co.ke",
+      "property": "https://mauamarketplace.eu.cc/",
+      "host": "mauamarketplace.eu.cc",
       "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
-      "previous_clicks": 0.0,
-      "clicks_delta": 0.0,
-      "impressions": 1.0,
-      "previous_impressions": 0.0,
-      "impressions_delta": 1.0,
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
       "ctr": 0.0,
-      "position": 72.0,
-      "query_page_rows": 1,
+      "position": null,
+      "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "sc-domain:accaforge.co.ke",
-          "path": "https://accaforge.co.ke/sitemap.xml",
-          "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-05T15:16:30.799Z",
-          "is_pending": false,
+          "property": "https://mauamarketplace.eu.cc/",
+          "path": "https://mauamarketplace.eu.cc/sitemap.xml",
+          "last_submitted": "2026-11-18T19:12:38.302Z",
+          "last_downloaded": null,
+          "is_pending": true,
           "is_sitemap_index": false,
           "errors": 0,
           "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "60",
-              "indexed": "0"
-            }
-          ]
+          "contents": []
         }
       ],
       "sitemap_errors": 0,
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 60,
+      "sitemap_submitted_urls": 0,
       "sitemap_indexed_urls": 0,
-      "inspected_urls": 1,
+      "inspected_urls": 0,
       "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/accumulator-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "last_crawl_time": "2026-11-30T13:54:06Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        }
-      ],
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "http://zandani.co.ke/",
+      "host": "zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
       "collection_error": null,
       "historical_error": null
     },
@@ -351,9 +217,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -373,9 +237,7 @@
             "https://hillspringsacademy.sc.ke/admissions",
             "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -389,15 +251,51 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/academics",
           "last_crawl_time": "2026-11-25T13:44:58Z",
           "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
       "historical_error": null
     },
     {
-      "property": "https://mauamarketplace.eu.cc/",
-      "host": "mauamarketplace.eu.cc",
+      "property": "https://www.jonathanmwaniki.co.ke/",
+      "host": "www.jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://www.jonathanmwaniki.co.ke/",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "https://wirapoint.pages.dev/",
+      "host": "wirapoint.pages.dev",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -411,9 +309,9 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://mauamarketplace.eu.cc/",
-          "path": "https://mauamarketplace.eu.cc/sitemap.xml",
-          "last_submitted": "2026-11-18T19:12:38.302Z",
+          "property": "https://wirapoint.pages.dev/",
+          "path": "https://wirapoint.pages.dev/sitemap.xml",
+          "last_submitted": "2026-11-19T12:11:40.228Z",
           "last_downloaded": null,
           "is_pending": true,
           "is_sitemap_index": false,
@@ -432,6 +330,138 @@
       "not_indexed_urls": 0,
       "indexing": [],
       "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:accaforge.co.ke",
+      "host": "accaforge.co.ke",
+      "permission_level": "siteOwner",
+      "health": "healthy",
+      "clicks": 0.0,
+      "previous_clicks": 0.0,
+      "clicks_delta": 0.0,
+      "impressions": 1.0,
+      "previous_impressions": 0.0,
+      "impressions_delta": 1.0,
+      "ctr": 0.0,
+      "position": 72.0,
+      "query_page_rows": 1,
+      "sitemaps": [
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "path": "https://accaforge.co.ke/sitemap.xml",
+          "last_submitted": "2026-11-25T17:58:47.439Z",
+          "last_downloaded": "2026-12-05T15:16:30.799Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "60",
+              "indexed": "0"
+            }
+          ]
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 60,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 1,
+      "not_indexed_urls": 0,
+      "indexing": [
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/accumulator-tips",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "last_crawl_time": "2026-11-30T13:54:06Z",
+          "referring_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        }
+      ],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "http://jonathanmwaniki.co.ke/",
+      "host": "jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "http://jonathanmwaniki.co.ke/",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "http://www.jonathanmwaniki.co.ke/",
+      "host": "www.jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "http://www.jonathanmwaniki.co.ke/",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
       "historical_error": null
     },
     {
@@ -505,65 +535,8 @@
       "historical_error": null
     },
     {
-      "property": "https://mauamarketplace.pages.dev/",
-      "host": "mauamarketplace.pages.dev",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://mauamarketplace.pages.dev/",
-          "path": "https://mauamarketplace.pages.dev/sitemap.xml",
-          "last_submitted": "2026-11-06T21:12:31.333Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 1,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "https://mauamarketplace.pages.dev/",
-          "url": "https://mauamarketplace.pages.dev/",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://mauamarketplace.pages.dev/",
-          "user_canonical": "https://mauamarketplace.eu.cc/",
-          "last_crawl_time": "2026-12-06T02:07:31Z",
-          "referring_urls": [
-            "https://mauamarketplace.pages.dev/refund-policy",
-            "https://mauamarketplace.pages.dev/saved"
-          ],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "https://www.zandani.co.ke/",
-      "host": "www.zandani.co.ke",
+      "property": "https://accaforge.zandani.co.ke/",
+      "host": "accaforge.zandani.co.ke",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -586,6 +559,40 @@
       "not_indexed_urls": 0,
       "indexing": [],
       "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:mauamarketplace.pages.dev",
+      "host": "mauamarketplace.pages.dev",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "sc-domain:mauamarketplace.pages.dev",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
       "historical_error": null
     },
     {
@@ -659,56 +666,6 @@
       "historical_error": null
     },
     {
-      "property": "https://wirapoint.eu.cc/",
-      "host": "wirapoint.eu.cc",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://wirapoint.eu.cc/",
-          "path": "https://wirapoint.eu.cc/sitemap.xml",
-          "last_submitted": "2026-11-20T08:52:20.582Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        },
-        {
-          "property": "https://wirapoint.eu.cc/",
-          "path": "https://wirapoint.eu.cc/sitemap-blog.xml",
-          "last_submitted": "2026-11-19T15:08:58.051Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
       "property": "sc-domain:accaforge.eu.cc",
       "host": "accaforge.eu.cc",
       "permission_level": "siteOwner",
@@ -748,35 +705,8 @@
       "historical_error": null
     },
     {
-      "property": "http://zandani.co.ke/",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "https://www.jonathanmwaniki.co.ke/",
-      "host": "www.jonathanmwaniki.co.ke",
+      "property": "sc-domain:jonathanmwaniki.co.ke",
+      "host": "jonathanmwaniki.co.ke",
       "permission_level": "siteUnverifiedUser",
       "health": "access_error",
       "clicks": 0,
@@ -790,10 +720,10 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://www.jonathanmwaniki.co.ke/",
+          "property": "sc-domain:jonathanmwaniki.co.ke",
           "errors": 0,
           "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]"
         }
       ],
       "sitemap_errors": 0,
@@ -805,12 +735,12 @@
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]",
       "historical_error": null
     },
     {
-      "property": "https://wirapoint.pages.dev/",
-      "host": "wirapoint.pages.dev",
+      "property": "https://mauamarketplace.pages.dev/",
+      "host": "mauamarketplace.pages.dev",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -824,9 +754,77 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://wirapoint.pages.dev/",
-          "path": "https://wirapoint.pages.dev/sitemap.xml",
-          "last_submitted": "2026-11-19T12:11:40.228Z",
+          "property": "https://mauamarketplace.pages.dev/",
+          "path": "https://mauamarketplace.pages.dev/sitemap.xml",
+          "last_submitted": "2026-11-06T21:12:31.333Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 1,
+      "not_indexed_urls": 0,
+      "indexing": [
+        {
+          "property": "https://mauamarketplace.pages.dev/",
+          "url": "https://mauamarketplace.pages.dev/",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://mauamarketplace.pages.dev/",
+          "user_canonical": "https://mauamarketplace.eu.cc/",
+          "last_crawl_time": "2026-12-06T02:07:31Z",
+          "referring_urls": [
+            "https://mauamarketplace.pages.dev/refund-policy",
+            "https://mauamarketplace.pages.dev/saved"
+          ],
+          "sitemap_urls": []
+        }
+      ],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "https://wirapoint.eu.cc/",
+      "host": "wirapoint.eu.cc",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://wirapoint.eu.cc/",
+          "path": "https://wirapoint.eu.cc/sitemap.xml",
+          "last_submitted": "2026-11-20T08:52:20.582Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        },
+        {
+          "property": "https://wirapoint.eu.cc/",
+          "path": "https://wirapoint.eu.cc/sitemap-blog.xml",
+          "last_submitted": "2026-11-19T15:08:58.051Z",
           "last_downloaded": null,
           "is_pending": true,
           "is_sitemap_index": false,
@@ -948,9 +946,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -970,9 +966,7 @@
             "https://hillspringsacademy.sc.ke/admissions",
             "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -986,7 +980,9 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/academics",
           "last_crawl_time": "2026-11-25T13:44:58Z",
           "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
@@ -1291,9 +1287,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1313,9 +1307,7 @@
             "https://hillspringsacademy.sc.ke/admissions",
             "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1329,7 +1321,9 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/academics",
           "last_crawl_time": "2026-11-25T13:44:58Z",
           "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
@@ -1576,9 +1570,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1598,9 +1590,7 @@
             "https://hillspringsacademy.sc.ke/admissions",
             "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1614,7 +1604,9 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/academics",
           "last_crawl_time": "2026-11-25T13:44:58Z",
           "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
