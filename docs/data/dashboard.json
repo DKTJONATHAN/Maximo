@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:53:43.384446+00:00",
+  "generated_at": "2026-12-07T19:38:39.510618+00:00",
   "period": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
   },
   "comparison_period": {
-    "start": "2026-10-09",
-    "end": "2026-11-05"
+    "start": "2026-10-10",
+    "end": "2026-11-06"
   },
   "summary": {
     "properties_discovered": 17,
@@ -15,252 +15,18 @@
     "properties_with_errors": 5,
     "clicks": 1.0,
     "previous_clicks": 12.0,
-    "impressions": 153.0,
-    "previous_impressions": 129.0,
+    "impressions": 157.0,
+    "previous_impressions": 143.0,
     "sitemap_errors": 1,
     "sitemap_warnings": 0,
     "sitemap_submitted_urls": 704,
     "sitemap_indexed_urls": 0,
-    "inspected_urls": 9,
+    "inspected_urls": 7,
     "not_indexed_urls": 0
   },
   "properties": [
     {
-      "property": "https://www.zandani.co.ke/",
-      "host": "www.zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "https://mauamarketplace.eu.cc/",
-      "host": "mauamarketplace.eu.cc",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://mauamarketplace.eu.cc/",
-          "path": "https://mauamarketplace.eu.cc/sitemap.xml",
-          "last_submitted": "2026-11-18T19:12:38.302Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "http://zandani.co.ke/",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:hillspringsacademy.sc.ke",
-      "host": "hillspringsacademy.sc.ke",
-      "permission_level": "siteOwner",
-      "health": "needs_attention",
-      "clicks": 1.0,
-      "previous_clicks": 4.0,
-      "clicks_delta": -3.0,
-      "impressions": 149.0,
-      "previous_impressions": 65.0,
-      "impressions_delta": 84.0,
-      "ctr": 0.006711,
-      "position": 8.7,
-      "query_page_rows": 69,
-      "sitemaps": [
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "path": "https://hillspringsacademy.sc.ke/sitemap.xml",
-          "last_submitted": "2026-11-15T14:53:43.783Z",
-          "last_downloaded": "2026-12-04T06:59:18.395Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "22",
-              "indexed": "0"
-            }
-          ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "path": "https://hillspringsacademy.sc.ke/sitemap.",
-          "last_submitted": "2026-11-15T14:48:03.863Z",
-          "last_downloaded": "2026-11-26T23:17:01.648Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 1,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 1,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 22,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 5,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/uniforms",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "last_crawl_time": "2026-11-24T21:40:25Z",
-          "referring_urls": [],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
-          "user_canonical": null,
-          "last_crawl_time": "2026-11-20T19:29:22Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/reading-materials"
-          ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-11-24T15:37:23Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/",
-          "user_canonical": "https://hillspringsacademy.sc.ke/",
-          "last_crawl_time": "2026-11-28T21:15:43Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/privacy",
-            "https://hillspringsacademy.sc.ke/school-life",
-            "https://hillspringsacademy.sc.ke/signup",
-            "https://hillspringsacademy.sc.ke/admissions",
-            "https://hillspringsacademy.sc.ke/apply"
-          ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/academics",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/academics",
-          "user_canonical": "https://hillspringsacademy.sc.ke/academics",
-          "last_crawl_time": "2026-11-25T13:44:58Z",
-          "referring_urls": [],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "https://www.jonathanmwaniki.co.ke/",
+      "property": "http://www.jonathanmwaniki.co.ke/",
       "host": "www.jonathanmwaniki.co.ke",
       "permission_level": "siteUnverifiedUser",
       "health": "access_error",
@@ -275,7 +41,7 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://www.jonathanmwaniki.co.ke/",
+          "property": "http://www.jonathanmwaniki.co.ke/",
           "errors": 0,
           "warnings": 0,
           "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
@@ -333,151 +99,19 @@
       "historical_error": null
     },
     {
-      "property": "sc-domain:accaforge.co.ke",
-      "host": "accaforge.co.ke",
-      "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
-      "previous_clicks": 0.0,
-      "clicks_delta": 0.0,
-      "impressions": 1.0,
-      "previous_impressions": 0.0,
-      "impressions_delta": 1.0,
-      "ctr": 0.0,
-      "position": 72.0,
-      "query_page_rows": 1,
-      "sitemaps": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "path": "https://accaforge.co.ke/sitemap.xml",
-          "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-05T15:16:30.799Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "60",
-              "indexed": "0"
-            }
-          ]
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 60,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 1,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/accumulator-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "last_crawl_time": "2026-11-30T13:54:06Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "http://jonathanmwaniki.co.ke/",
-      "host": "jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "http://jonathanmwaniki.co.ke/",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "http://www.jonathanmwaniki.co.ke/",
-      "host": "www.jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "http://www.jonathanmwaniki.co.ke/",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
-      "historical_error": null
-    },
-    {
       "property": "sc-domain:zandani.co.ke",
       "host": "zandani.co.ke",
       "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
+      "health": "no_search_data",
+      "clicks": 0,
       "previous_clicks": 8.0,
       "clicks_delta": -8.0,
-      "impressions": 3.0,
-      "previous_impressions": 64.0,
-      "impressions_delta": -61.0,
+      "impressions": 0,
+      "previous_impressions": 67.0,
+      "impressions_delta": -67.0,
       "ctr": 0.0,
-      "position": 5.67,
-      "query_page_rows": 1,
+      "position": null,
+      "query_page_rows": 0,
       "sitemaps": [
         {
           "property": "sc-domain:zandani.co.ke",
@@ -508,29 +142,48 @@
       "inspection_errors": 0,
       "sitemap_submitted_urls": 311,
       "sitemap_indexed_urls": 0,
-      "inspected_urls": 1,
+      "inspected_urls": 0,
       "not_indexed_urls": 0,
-      "indexing": [
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:accaforge.eu.cc",
+      "host": "accaforge.eu.cc",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
         {
-          "property": "sc-domain:zandani.co.ke",
-          "url": "https://zandani.co.ke/",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://zandani.co.ke/",
-          "user_canonical": "https://zandani.co.ke/",
-          "last_crawl_time": "2026-12-06T07:53:32Z",
-          "referring_urls": [
-            "https://zandani.co.ke/article/how-to-use-music-to-reduce-pet-stress-in-2026",
-            "https://zandani.co.ke/article/radio-africa-group-presenters-swap-stations-following-listener-vote",
-            "https://zandani.co.ke/tag/pritty-vishy-motorbike",
-            "http://zandani.co.ke/"
-          ],
-          "sitemap_urls": []
+          "property": "sc-domain:accaforge.eu.cc",
+          "path": "https://accaforge.eu.cc/sitemap.xml",
+          "last_submitted": "2026-11-16T11:53:38.854Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
         }
       ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
       "collection_error": null,
       "historical_error": null
     },
@@ -559,40 +212,6 @@
       "not_indexed_urls": 0,
       "indexing": [],
       "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:mauamarketplace.pages.dev",
-      "host": "mauamarketplace.pages.dev",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:mauamarketplace.pages.dev",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
       "historical_error": null
     },
     {
@@ -639,103 +258,10 @@
       "inspection_errors": 0,
       "sitemap_submitted_urls": 311,
       "sitemap_indexed_urls": 0,
-      "inspected_urls": 1,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "https://zandani.co.ke/",
-          "url": "https://zandani.co.ke/",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://zandani.co.ke/",
-          "user_canonical": "https://zandani.co.ke/",
-          "last_crawl_time": "2026-12-06T07:53:32Z",
-          "referring_urls": [
-            "https://zandani.co.ke/article/how-to-use-music-to-reduce-pet-stress-in-2026",
-            "https://zandani.co.ke/article/radio-africa-group-presenters-swap-stations-following-listener-vote",
-            "https://zandani.co.ke/tag/pritty-vishy-motorbike",
-            "http://zandani.co.ke/"
-          ],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:accaforge.eu.cc",
-      "host": "accaforge.eu.cc",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:accaforge.eu.cc",
-          "path": "https://accaforge.eu.cc/sitemap.xml",
-          "last_submitted": "2026-11-16T11:53:38.854Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
       "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:jonathanmwaniki.co.ke",
-      "host": "jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:jonathanmwaniki.co.ke",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]",
       "historical_error": null
     },
     {
@@ -796,58 +322,6 @@
       "historical_error": null
     },
     {
-      "property": "https://wirapoint.eu.cc/",
-      "host": "wirapoint.eu.cc",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://wirapoint.eu.cc/",
-          "path": "https://wirapoint.eu.cc/sitemap.xml",
-          "last_submitted": "2026-11-20T08:52:20.582Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        },
-        {
-          "property": "https://wirapoint.eu.cc/",
-          "path": "https://wirapoint.eu.cc/sitemap-blog.xml",
-          "last_submitted": "2026-11-19T15:08:58.051Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    }
-  ],
-  "best_performers": [
-    {
       "property": "sc-domain:hillspringsacademy.sc.ke",
       "host": "hillspringsacademy.sc.ke",
       "permission_level": "siteOwner",
@@ -855,12 +329,12 @@
       "clicks": 1.0,
       "previous_clicks": 4.0,
       "clicks_delta": -3.0,
-      "impressions": 149.0,
-      "previous_impressions": 65.0,
-      "impressions_delta": 84.0,
-      "ctr": 0.006711,
-      "position": 8.7,
-      "query_page_rows": 69,
+      "impressions": 154.0,
+      "previous_impressions": 76.0,
+      "impressions_delta": 78.0,
+      "ctr": 0.006494,
+      "position": 8.43,
+      "query_page_rows": 74,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -883,7 +357,7 @@
           "property": "sc-domain:hillspringsacademy.sc.ke",
           "path": "https://hillspringsacademy.sc.ke/sitemap.",
           "last_submitted": "2026-11-15T14:48:03.863Z",
-          "last_downloaded": "2026-11-26T23:17:01.648Z",
+          "last_downloaded": "2026-12-07T17:04:03.487Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 1,
@@ -946,7 +420,9 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -958,13 +434,13 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://hillspringsacademy.sc.ke/",
           "user_canonical": "https://hillspringsacademy.sc.ke/",
-          "last_crawl_time": "2026-11-28T21:15:43Z",
+          "last_crawl_time": "2026-12-06T22:50:27Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/privacy",
-            "https://hillspringsacademy.sc.ke/school-life",
-            "https://hillspringsacademy.sc.ke/signup",
-            "https://hillspringsacademy.sc.ke/admissions",
-            "https://hillspringsacademy.sc.ke/apply"
+            "https://hillspringsacademy.sc.ke/fees",
+            "https://hillspringsacademy.sc.ke/delete-account",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog",
+            "https://hillspringsacademy.sc.ke/privacy"
           ],
           "sitemap_urls": []
         },
@@ -989,25 +465,170 @@
       "historical_error": null
     },
     {
-      "property": "sc-domain:zandani.co.ke",
+      "property": "http://zandani.co.ke/",
       "host": "zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "https://wirapoint.eu.cc/",
+      "host": "wirapoint.eu.cc",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://wirapoint.eu.cc/",
+          "path": "https://wirapoint.eu.cc/sitemap.xml",
+          "last_submitted": "2026-11-20T08:52:20.582Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        },
+        {
+          "property": "https://wirapoint.eu.cc/",
+          "path": "https://wirapoint.eu.cc/sitemap-blog.xml",
+          "last_submitted": "2026-11-19T15:08:58.051Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "https://www.jonathanmwaniki.co.ke/",
+      "host": "www.jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://www.jonathanmwaniki.co.ke/",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:mauamarketplace.pages.dev",
+      "host": "mauamarketplace.pages.dev",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "sc-domain:mauamarketplace.pages.dev",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:accaforge.co.ke",
+      "host": "accaforge.co.ke",
       "permission_level": "siteOwner",
       "health": "healthy",
       "clicks": 0.0,
-      "previous_clicks": 8.0,
-      "clicks_delta": -8.0,
+      "previous_clicks": 0.0,
+      "clicks_delta": 0.0,
       "impressions": 3.0,
-      "previous_impressions": 64.0,
-      "impressions_delta": -61.0,
+      "previous_impressions": 0.0,
+      "impressions_delta": 3.0,
       "ctr": 0.0,
-      "position": 5.67,
+      "position": 78.0,
       "query_page_rows": 1,
       "sitemaps": [
         {
-          "property": "sc-domain:zandani.co.ke",
-          "path": "https://zandani.co.ke/sitemap.xml",
-          "last_submitted": "2026-12-06T06:22:43.554Z",
-          "last_downloaded": "2026-12-06T06:22:44.092Z",
+          "property": "sc-domain:accaforge.co.ke",
+          "path": "https://accaforge.co.ke/sitemap.xml",
+          "last_submitted": "2026-11-25T17:58:47.439Z",
+          "last_downloaded": "2026-12-05T15:16:30.799Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1015,12 +636,7 @@
           "contents": [
             {
               "type": "web",
-              "submitted": "291",
-              "indexed": "0"
-            },
-            {
-              "type": "image",
-              "submitted": "20",
+              "submitted": "60",
               "indexed": "0"
             }
           ]
@@ -1030,29 +646,307 @@
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 311,
+      "sitemap_submitted_urls": 60,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 1,
       "not_indexed_urls": 0,
       "indexing": [
         {
-          "property": "sc-domain:zandani.co.ke",
-          "url": "https://zandani.co.ke/",
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/accumulator-tips",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
           "indexing_state": "INDEXING_ALLOWED",
           "robots_txt_state": "ALLOWED",
           "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://zandani.co.ke/",
-          "user_canonical": "https://zandani.co.ke/",
-          "last_crawl_time": "2026-12-06T07:53:32Z",
+          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "last_crawl_time": "2026-11-30T13:54:06Z",
           "referring_urls": [
-            "https://zandani.co.ke/article/how-to-use-music-to-reduce-pet-stress-in-2026",
-            "https://zandani.co.ke/article/radio-africa-group-presenters-swap-stations-following-listener-vote",
-            "https://zandani.co.ke/tag/pritty-vishy-motorbike",
-            "http://zandani.co.ke/"
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        }
+      ],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:jonathanmwaniki.co.ke",
+      "host": "jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "sc-domain:jonathanmwaniki.co.ke",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "https://mauamarketplace.eu.cc/",
+      "host": "mauamarketplace.eu.cc",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://mauamarketplace.eu.cc/",
+          "path": "https://mauamarketplace.eu.cc/sitemap.xml",
+          "last_submitted": "2026-11-18T19:12:38.302Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "http://jonathanmwaniki.co.ke/",
+      "host": "jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "http://jonathanmwaniki.co.ke/",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "https://www.zandani.co.ke/",
+      "host": "www.zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    }
+  ],
+  "best_performers": [
+    {
+      "property": "sc-domain:hillspringsacademy.sc.ke",
+      "host": "hillspringsacademy.sc.ke",
+      "permission_level": "siteOwner",
+      "health": "needs_attention",
+      "clicks": 1.0,
+      "previous_clicks": 4.0,
+      "clicks_delta": -3.0,
+      "impressions": 154.0,
+      "previous_impressions": 76.0,
+      "impressions_delta": 78.0,
+      "ctr": 0.006494,
+      "position": 8.43,
+      "query_page_rows": 74,
+      "sitemaps": [
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "path": "https://hillspringsacademy.sc.ke/sitemap.xml",
+          "last_submitted": "2026-11-15T14:53:43.783Z",
+          "last_downloaded": "2026-12-04T06:59:18.395Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "22",
+              "indexed": "0"
+            }
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "path": "https://hillspringsacademy.sc.ke/sitemap.",
+          "last_submitted": "2026-11-15T14:48:03.863Z",
+          "last_downloaded": "2026-12-07T17:04:03.487Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 1,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
+      "sitemap_errors": 1,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 22,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 5,
+      "not_indexed_urls": 0,
+      "indexing": [
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/uniforms",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "last_crawl_time": "2026-11-24T21:40:25Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
+          "user_canonical": null,
+          "last_crawl_time": "2026-11-20T19:29:22Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/reading-materials"
           ],
           "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-11-24T15:37:23Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/",
+          "user_canonical": "https://hillspringsacademy.sc.ke/",
+          "last_crawl_time": "2026-12-06T22:50:27Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/fees",
+            "https://hillspringsacademy.sc.ke/delete-account",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog",
+            "https://hillspringsacademy.sc.ke/privacy"
+          ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/academics",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/academics",
+          "user_canonical": "https://hillspringsacademy.sc.ke/academics",
+          "last_crawl_time": "2026-11-25T13:44:58Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
@@ -1066,11 +960,11 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 1.0,
+      "impressions": 3.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 1.0,
+      "impressions_delta": 3.0,
       "ctr": 0.0,
-      "position": 72.0,
+      "position": 78.0,
       "query_page_rows": 1,
       "sitemaps": [
         {
@@ -1132,11 +1026,11 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 1.0,
+      "impressions": 3.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 1.0,
+      "impressions_delta": 3.0,
       "ctr": 0.0,
-      "position": 72.0,
+      "position": 78.0,
       "query_page_rows": 1,
       "sitemaps": [
         {
@@ -1196,12 +1090,12 @@
       "clicks": 1.0,
       "previous_clicks": 4.0,
       "clicks_delta": -3.0,
-      "impressions": 149.0,
-      "previous_impressions": 65.0,
-      "impressions_delta": 84.0,
-      "ctr": 0.006711,
-      "position": 8.7,
-      "query_page_rows": 69,
+      "impressions": 154.0,
+      "previous_impressions": 76.0,
+      "impressions_delta": 78.0,
+      "ctr": 0.006494,
+      "position": 8.43,
+      "query_page_rows": 74,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1224,7 +1118,7 @@
           "property": "sc-domain:hillspringsacademy.sc.ke",
           "path": "https://hillspringsacademy.sc.ke/sitemap.",
           "last_submitted": "2026-11-15T14:48:03.863Z",
-          "last_downloaded": "2026-11-26T23:17:01.648Z",
+          "last_downloaded": "2026-12-07T17:04:03.487Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 1,
@@ -1287,7 +1181,9 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1299,13 +1195,13 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://hillspringsacademy.sc.ke/",
           "user_canonical": "https://hillspringsacademy.sc.ke/",
-          "last_crawl_time": "2026-11-28T21:15:43Z",
+          "last_crawl_time": "2026-12-06T22:50:27Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/privacy",
-            "https://hillspringsacademy.sc.ke/school-life",
-            "https://hillspringsacademy.sc.ke/signup",
-            "https://hillspringsacademy.sc.ke/admissions",
-            "https://hillspringsacademy.sc.ke/apply"
+            "https://hillspringsacademy.sc.ke/fees",
+            "https://hillspringsacademy.sc.ke/delete-account",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog",
+            "https://hillspringsacademy.sc.ke/privacy"
           ],
           "sitemap_urls": []
         },
@@ -1328,149 +1224,9 @@
       ],
       "collection_error": null,
       "historical_error": null
-    },
-    {
-      "property": "sc-domain:zandani.co.ke",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
-      "previous_clicks": 8.0,
-      "clicks_delta": -8.0,
-      "impressions": 3.0,
-      "previous_impressions": 64.0,
-      "impressions_delta": -61.0,
-      "ctr": 0.0,
-      "position": 5.67,
-      "query_page_rows": 1,
-      "sitemaps": [
-        {
-          "property": "sc-domain:zandani.co.ke",
-          "path": "https://zandani.co.ke/sitemap.xml",
-          "last_submitted": "2026-12-06T06:22:43.554Z",
-          "last_downloaded": "2026-12-06T06:22:44.092Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "291",
-              "indexed": "0"
-            },
-            {
-              "type": "image",
-              "submitted": "20",
-              "indexed": "0"
-            }
-          ]
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 311,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 1,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:zandani.co.ke",
-          "url": "https://zandani.co.ke/",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://zandani.co.ke/",
-          "user_canonical": "https://zandani.co.ke/",
-          "last_crawl_time": "2026-12-06T07:53:32Z",
-          "referring_urls": [
-            "https://zandani.co.ke/article/how-to-use-music-to-reduce-pet-stress-in-2026",
-            "https://zandani.co.ke/article/radio-africa-group-presenters-swap-stations-following-listener-vote",
-            "https://zandani.co.ke/tag/pritty-vishy-motorbike",
-            "http://zandani.co.ke/"
-          ],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
     }
   ],
   "biggest_decliners": [
-    {
-      "property": "sc-domain:zandani.co.ke",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
-      "previous_clicks": 8.0,
-      "clicks_delta": -8.0,
-      "impressions": 3.0,
-      "previous_impressions": 64.0,
-      "impressions_delta": -61.0,
-      "ctr": 0.0,
-      "position": 5.67,
-      "query_page_rows": 1,
-      "sitemaps": [
-        {
-          "property": "sc-domain:zandani.co.ke",
-          "path": "https://zandani.co.ke/sitemap.xml",
-          "last_submitted": "2026-12-06T06:22:43.554Z",
-          "last_downloaded": "2026-12-06T06:22:44.092Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "291",
-              "indexed": "0"
-            },
-            {
-              "type": "image",
-              "submitted": "20",
-              "indexed": "0"
-            }
-          ]
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 311,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 1,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:zandani.co.ke",
-          "url": "https://zandani.co.ke/",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://zandani.co.ke/",
-          "user_canonical": "https://zandani.co.ke/",
-          "last_crawl_time": "2026-12-06T07:53:32Z",
-          "referring_urls": [
-            "https://zandani.co.ke/article/how-to-use-music-to-reduce-pet-stress-in-2026",
-            "https://zandani.co.ke/article/radio-africa-group-presenters-swap-stations-following-listener-vote",
-            "https://zandani.co.ke/tag/pritty-vishy-motorbike",
-            "http://zandani.co.ke/"
-          ],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
     {
       "property": "sc-domain:hillspringsacademy.sc.ke",
       "host": "hillspringsacademy.sc.ke",
@@ -1479,12 +1235,12 @@
       "clicks": 1.0,
       "previous_clicks": 4.0,
       "clicks_delta": -3.0,
-      "impressions": 149.0,
-      "previous_impressions": 65.0,
-      "impressions_delta": 84.0,
-      "ctr": 0.006711,
-      "position": 8.7,
-      "query_page_rows": 69,
+      "impressions": 154.0,
+      "previous_impressions": 76.0,
+      "impressions_delta": 78.0,
+      "ctr": 0.006494,
+      "position": 8.43,
+      "query_page_rows": 74,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1507,7 +1263,7 @@
           "property": "sc-domain:hillspringsacademy.sc.ke",
           "path": "https://hillspringsacademy.sc.ke/sitemap.",
           "last_submitted": "2026-11-15T14:48:03.863Z",
-          "last_downloaded": "2026-11-26T23:17:01.648Z",
+          "last_downloaded": "2026-12-07T17:04:03.487Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 1,
@@ -1570,7 +1326,9 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1582,13 +1340,13 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://hillspringsacademy.sc.ke/",
           "user_canonical": "https://hillspringsacademy.sc.ke/",
-          "last_crawl_time": "2026-11-28T21:15:43Z",
+          "last_crawl_time": "2026-12-06T22:50:27Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/privacy",
-            "https://hillspringsacademy.sc.ke/school-life",
-            "https://hillspringsacademy.sc.ke/signup",
-            "https://hillspringsacademy.sc.ke/admissions",
-            "https://hillspringsacademy.sc.ke/apply"
+            "https://hillspringsacademy.sc.ke/fees",
+            "https://hillspringsacademy.sc.ke/delete-account",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog",
+            "https://hillspringsacademy.sc.ke/privacy"
           ],
           "sitemap_urls": []
         },
@@ -1620,11 +1378,11 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 1.0,
+      "impressions": 3.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 1.0,
+      "impressions_delta": 3.0,
       "ctr": 0.0,
-      "position": 72.0,
+      "position": 78.0,
       "query_page_rows": 1,
       "sitemaps": [
         {
