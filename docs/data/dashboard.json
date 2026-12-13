@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T22:14:39.152416+00:00",
+  "generated_at": "2026-12-13T21:40:58.940888+00:00",
   "period": {
-    "start": "2026-11-12",
-    "end": "2026-12-09"
+    "start": "2026-11-13",
+    "end": "2026-12-10"
   },
   "comparison_period": {
-    "start": "2026-10-15",
-    "end": "2026-11-11"
+    "start": "2026-10-16",
+    "end": "2026-11-12"
   },
   "summary": {
     "properties_discovered": 18,
@@ -15,8 +15,8 @@
     "properties_with_errors": 7,
     "clicks": 1.0,
     "previous_clicks": 12.0,
-    "impressions": 175.0,
-    "previous_impressions": 157.0,
+    "impressions": 181.0,
+    "previous_impressions": 159.0,
     "sitemap_errors": 1,
     "sitemap_warnings": 0,
     "sitemap_submitted_urls": 698,
@@ -26,40 +26,6 @@
   },
   "properties": [
     {
-      "property": "http://jonathanmwaniki.co.ke/",
-      "host": "jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "http://jonathanmwaniki.co.ke/",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
-      "historical_error": null
-    },
-    {
       "property": "sc-domain:accaforge.co.ke",
       "host": "accaforge.co.ke",
       "permission_level": "siteOwner",
@@ -67,18 +33,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 17.0,
+      "impressions": 19.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 17.0,
+      "impressions_delta": 19.0,
       "ctr": 0.0,
-      "position": 66.41,
+      "position": 67.79,
       "query_page_rows": 6,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-12T09:47:50.405Z",
+          "last_downloaded": "2026-12-13T10:20:56.102Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -115,9 +81,7 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -142,8 +106,153 @@
       "historical_error": null
     },
     {
-      "property": "https://mauamarketplace.eu.cc/",
-      "host": "mauamarketplace.eu.cc",
+      "property": "sc-domain:hillspringsacademy.sc.ke",
+      "host": "hillspringsacademy.sc.ke",
+      "permission_level": "siteOwner",
+      "health": "needs_attention",
+      "clicks": 1.0,
+      "previous_clicks": 4.0,
+      "clicks_delta": -3.0,
+      "impressions": 162.0,
+      "previous_impressions": 93.0,
+      "impressions_delta": 69.0,
+      "ctr": 0.006173,
+      "position": 9.46,
+      "query_page_rows": 76,
+      "sitemaps": [
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "path": "https://hillspringsacademy.sc.ke/sitemap.xml",
+          "last_submitted": "2026-11-15T14:53:43.783Z",
+          "last_downloaded": "2026-12-13T06:41:58.885Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "22",
+              "indexed": "0"
+            }
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "path": "https://hillspringsacademy.sc.ke/sitemap.",
+          "last_submitted": "2026-11-15T14:48:03.863Z",
+          "last_downloaded": "2026-12-07T17:04:03.487Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 1,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
+      "sitemap_errors": 1,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 22,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 5,
+      "not_indexed_urls": 0,
+      "indexing": [
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/uniforms",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "last_crawl_time": "2026-12-09T21:20:15Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
+          "user_canonical": null,
+          "last_crawl_time": "2026-12-13T10:15:40Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/reading-materials"
+          ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/",
+          "user_canonical": "https://hillspringsacademy.sc.ke/",
+          "last_crawl_time": "2026-12-09T09:19:44Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/blog/why-play-matters-in-early-learning",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+            "https://hillspringsacademy.sc.ke/apply",
+            "https://hillspringsacademy.sc.ke/enquire"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-13T12:54:19Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/reading-material/HYG%20GRADE%201%20NOTES.pdf",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/HYG%20GRADE%201%20NOTES.pdf",
+          "user_canonical": null,
+          "last_crawl_time": "2026-11-04T09:01:05Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/reading-materials"
+          ],
+          "sitemap_urls": []
+        }
+      ],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "https://zandani.co.ke/",
+      "host": "zandani.co.ke",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -157,46 +266,7 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://mauamarketplace.eu.cc/",
-          "path": "https://mauamarketplace.eu.cc/sitemap.xml",
-          "last_submitted": "2026-11-18T19:12:38.302Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:zandani.co.ke",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 8.0,
-      "clicks_delta": -8.0,
-      "impressions": 0,
-      "previous_impressions": 67.0,
-      "impressions_delta": -67.0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:zandani.co.ke",
+          "property": "https://zandani.co.ke/",
           "path": "https://zandani.co.ke/sitemap.xml",
           "last_submitted": "2026-12-06T06:22:43.554Z",
           "last_downloaded": "2026-12-06T06:22:44.092Z",
@@ -231,8 +301,8 @@
       "historical_error": null
     },
     {
-      "property": "sc-domain:mauamarketplace.pages.dev",
-      "host": "mauamarketplace.pages.dev",
+      "property": "http://www.jonathanmwaniki.co.ke/",
+      "host": "www.jonathanmwaniki.co.ke",
       "permission_level": "siteUnverifiedUser",
       "health": "access_error",
       "clicks": 0,
@@ -246,10 +316,10 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "sc-domain:mauamarketplace.pages.dev",
+          "property": "http://www.jonathanmwaniki.co.ke/",
           "errors": 0,
           "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
         }
       ],
       "sitemap_errors": 0,
@@ -261,12 +331,100 @@
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
       "historical_error": null
     },
     {
-      "property": "https://wirapoint.pages.dev/",
-      "host": "wirapoint.pages.dev",
+      "property": "http://zandani.co.ke/",
+      "host": "zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:jonathanmwaniki.co.ke",
+      "host": "jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "sc-domain:jonathanmwaniki.co.ke",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "https://accaforge.zandani.co.ke/",
+      "host": "accaforge.zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "https://mauamarketplace.eu.cc/",
+      "host": "mauamarketplace.eu.cc",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -280,9 +438,9 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://wirapoint.pages.dev/",
-          "path": "https://wirapoint.pages.dev/sitemap.xml",
-          "last_submitted": "2026-11-19T12:11:40.228Z",
+          "property": "https://mauamarketplace.eu.cc/",
+          "path": "https://mauamarketplace.eu.cc/sitemap.xml",
+          "last_submitted": "2026-11-18T19:12:38.302Z",
           "last_downloaded": null,
           "is_pending": true,
           "is_sitemap_index": false,
@@ -338,42 +496,58 @@
       "historical_error": null
     },
     {
-      "property": "https://www.jonathanmwaniki.co.ke/",
-      "host": "www.jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
+      "property": "sc-domain:zandani.co.ke",
+      "host": "zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
       "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
+      "previous_clicks": 8.0,
+      "clicks_delta": -8.0,
       "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
+      "previous_impressions": 66.0,
+      "impressions_delta": -66.0,
       "ctr": 0.0,
       "position": null,
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://www.jonathanmwaniki.co.ke/",
+          "property": "sc-domain:zandani.co.ke",
+          "path": "https://zandani.co.ke/sitemap.xml",
+          "last_submitted": "2026-12-06T06:22:43.554Z",
+          "last_downloaded": "2026-12-06T06:22:44.092Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
           "errors": 0,
           "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "291",
+              "indexed": "0"
+            },
+            {
+              "type": "image",
+              "submitted": "20",
+              "indexed": "0"
+            }
+          ]
         }
       ],
       "sitemap_errors": 0,
       "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
+      "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
+      "sitemap_submitted_urls": 311,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "collection_error": null,
       "historical_error": null
     },
     {
-      "property": "https://accaforge.zandani.co.ke/",
-      "host": "accaforge.zandani.co.ke",
+      "property": "https://wirapoint.pages.dev/",
+      "host": "wirapoint.pages.dev",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -385,7 +559,19 @@
       "ctr": 0.0,
       "position": null,
       "query_page_rows": 0,
-      "sitemaps": [],
+      "sitemaps": [
+        {
+          "property": "https://wirapoint.pages.dev/",
+          "path": "https://wirapoint.pages.dev/sitemap.xml",
+          "last_submitted": "2026-11-19T12:11:40.228Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
       "sitemap_errors": 0,
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
@@ -396,74 +582,6 @@
       "not_indexed_urls": 0,
       "indexing": [],
       "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "http://www.jonathanmwaniki.co.ke/",
-      "host": "www.jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "http://www.jonathanmwaniki.co.ke/",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:jonathanmwaniki.co.ke",
-      "host": "jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:jonathanmwaniki.co.ke",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:jonathanmwaniki.co.ke'. See also: [URL]",
       "historical_error": null
     },
     {
@@ -517,8 +635,8 @@
       "historical_error": null
     },
     {
-      "property": "sc-domain:accaforge.eu.cc",
-      "host": "accaforge.eu.cc",
+      "property": "https://www.jonathanmwaniki.co.ke/",
+      "host": "www.jonathanmwaniki.co.ke",
       "permission_level": "siteUnverifiedUser",
       "health": "access_error",
       "clicks": 0,
@@ -532,10 +650,10 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "sc-domain:accaforge.eu.cc",
+          "property": "https://www.jonathanmwaniki.co.ke/",
           "errors": 0,
           "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]"
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
         }
       ],
       "sitemap_errors": 0,
@@ -547,152 +665,7 @@
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "sc-domain:hillspringsacademy.sc.ke",
-      "host": "hillspringsacademy.sc.ke",
-      "permission_level": "siteOwner",
-      "health": "needs_attention",
-      "clicks": 1.0,
-      "previous_clicks": 4.0,
-      "clicks_delta": -3.0,
-      "impressions": 158.0,
-      "previous_impressions": 90.0,
-      "impressions_delta": 68.0,
-      "ctr": 0.006329,
-      "position": 9.76,
-      "query_page_rows": 73,
-      "sitemaps": [
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "path": "https://hillspringsacademy.sc.ke/sitemap.xml",
-          "last_submitted": "2026-11-15T14:53:43.783Z",
-          "last_downloaded": "2026-12-04T06:59:18.395Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "22",
-              "indexed": "0"
-            }
-          ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "path": "https://hillspringsacademy.sc.ke/sitemap.",
-          "last_submitted": "2026-11-15T14:48:03.863Z",
-          "last_downloaded": "2026-12-07T17:04:03.487Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 1,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 1,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 22,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 5,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/uniforms",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "last_crawl_time": "2026-12-09T21:20:15Z",
-          "referring_urls": [],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
-          "user_canonical": null,
-          "last_crawl_time": "2026-11-20T19:29:22Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/reading-materials"
-          ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-11-24T15:37:23Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/",
-          "user_canonical": "https://hillspringsacademy.sc.ke/",
-          "last_crawl_time": "2026-12-09T09:19:44Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/enquire",
-            "https://hillspringsacademy.sc.ke/reading-materials",
-            "https://hillspringsacademy.sc.ke/terms",
-            "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/privacy"
-          ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/reading-material/HYG%20GRADE%201%20NOTES.pdf",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/HYG%20GRADE%201%20NOTES.pdf",
-          "user_canonical": null,
-          "last_crawl_time": "2026-11-04T09:01:05Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/reading-materials"
-          ],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
       "historical_error": null
     },
     {
@@ -730,10 +703,10 @@
       "historical_error": null
     },
     {
-      "property": "https://zandani.co.ke/",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
+      "property": "http://jonathanmwaniki.co.ke/",
+      "host": "jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
       "clicks": 0,
       "previous_clicks": 0,
       "clicks_delta": 0,
@@ -745,45 +718,29 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "https://zandani.co.ke/",
-          "path": "https://zandani.co.ke/sitemap.xml",
-          "last_submitted": "2026-12-06T06:22:43.554Z",
-          "last_downloaded": "2026-12-06T06:22:44.092Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
+          "property": "http://jonathanmwaniki.co.ke/",
           "errors": 0,
           "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "291",
-              "indexed": "0"
-            },
-            {
-              "type": "image",
-              "submitted": "20",
-              "indexed": "0"
-            }
-          ]
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
         }
       ],
       "sitemap_errors": 0,
       "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
+      "sitemap_fetch_errors": 1,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 311,
+      "sitemap_submitted_urls": 0,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": null,
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
       "historical_error": null
     },
     {
-      "property": "http://zandani.co.ke/",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
+      "property": "sc-domain:accaforge.eu.cc",
+      "host": "accaforge.eu.cc",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
       "clicks": 0,
       "previous_clicks": 0,
       "clicks_delta": 0,
@@ -793,17 +750,58 @@
       "ctr": 0.0,
       "position": null,
       "query_page_rows": 0,
-      "sitemaps": [],
+      "sitemaps": [
+        {
+          "property": "sc-domain:accaforge.eu.cc",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]"
+        }
+      ],
       "sitemap_errors": 0,
       "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
+      "sitemap_fetch_errors": 1,
       "inspection_errors": 0,
       "sitemap_submitted_urls": 0,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": null,
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:mauamarketplace.pages.dev",
+      "host": "mauamarketplace.pages.dev",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "sc-domain:mauamarketplace.pages.dev",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
       "historical_error": null
     },
     {
@@ -843,18 +841,18 @@
       "clicks": 1.0,
       "previous_clicks": 4.0,
       "clicks_delta": -3.0,
-      "impressions": 158.0,
-      "previous_impressions": 90.0,
-      "impressions_delta": 68.0,
-      "ctr": 0.006329,
-      "position": 9.76,
-      "query_page_rows": 73,
+      "impressions": 162.0,
+      "previous_impressions": 93.0,
+      "impressions_delta": 69.0,
+      "ctr": 0.006173,
+      "position": 9.46,
+      "query_page_rows": 76,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
           "path": "https://hillspringsacademy.sc.ke/sitemap.xml",
           "last_submitted": "2026-11-15T14:53:43.783Z",
-          "last_downloaded": "2026-12-04T06:59:18.395Z",
+          "last_downloaded": "2026-12-13T06:41:58.885Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -914,29 +912,11 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
           "user_canonical": null,
-          "last_crawl_time": "2026-11-20T19:29:22Z",
+          "last_crawl_time": "2026-12-13T10:15:40Z",
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/reading-materials"
           ],
           "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-11-24T15:37:23Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -950,11 +930,29 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-09T09:19:44Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/enquire",
-            "https://hillspringsacademy.sc.ke/reading-materials",
-            "https://hillspringsacademy.sc.ke/terms",
-            "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/privacy"
+            "https://hillspringsacademy.sc.ke/blog/why-play-matters-in-early-learning",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+            "https://hillspringsacademy.sc.ke/apply",
+            "https://hillspringsacademy.sc.ke/enquire"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-13T12:54:19Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
           ],
           "sitemap_urls": [
             "https://hillspringsacademy.sc.ke/sitemap.xml"
@@ -988,18 +986,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 17.0,
+      "impressions": 19.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 17.0,
+      "impressions_delta": 19.0,
       "ctr": 0.0,
-      "position": 66.41,
+      "position": 67.79,
       "query_page_rows": 6,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-12T09:47:50.405Z",
+          "last_downloaded": "2026-12-13T10:20:56.102Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1036,9 +1034,7 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -1072,18 +1068,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 17.0,
+      "impressions": 19.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 17.0,
+      "impressions_delta": 19.0,
       "ctr": 0.0,
-      "position": 66.41,
+      "position": 67.79,
       "query_page_rows": 6,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-12T09:47:50.405Z",
+          "last_downloaded": "2026-12-13T10:20:56.102Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1120,9 +1116,7 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -1154,18 +1148,18 @@
       "clicks": 1.0,
       "previous_clicks": 4.0,
       "clicks_delta": -3.0,
-      "impressions": 158.0,
-      "previous_impressions": 90.0,
-      "impressions_delta": 68.0,
-      "ctr": 0.006329,
-      "position": 9.76,
-      "query_page_rows": 73,
+      "impressions": 162.0,
+      "previous_impressions": 93.0,
+      "impressions_delta": 69.0,
+      "ctr": 0.006173,
+      "position": 9.46,
+      "query_page_rows": 76,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
           "path": "https://hillspringsacademy.sc.ke/sitemap.xml",
           "last_submitted": "2026-11-15T14:53:43.783Z",
-          "last_downloaded": "2026-12-04T06:59:18.395Z",
+          "last_downloaded": "2026-12-13T06:41:58.885Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1225,29 +1219,11 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
           "user_canonical": null,
-          "last_crawl_time": "2026-11-20T19:29:22Z",
+          "last_crawl_time": "2026-12-13T10:15:40Z",
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/reading-materials"
           ],
           "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-11-24T15:37:23Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1261,11 +1237,29 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-09T09:19:44Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/enquire",
-            "https://hillspringsacademy.sc.ke/reading-materials",
-            "https://hillspringsacademy.sc.ke/terms",
-            "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/privacy"
+            "https://hillspringsacademy.sc.ke/blog/why-play-matters-in-early-learning",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+            "https://hillspringsacademy.sc.ke/apply",
+            "https://hillspringsacademy.sc.ke/enquire"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-13T12:54:19Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
           ],
           "sitemap_urls": [
             "https://hillspringsacademy.sc.ke/sitemap.xml"
@@ -1301,18 +1295,18 @@
       "clicks": 1.0,
       "previous_clicks": 4.0,
       "clicks_delta": -3.0,
-      "impressions": 158.0,
-      "previous_impressions": 90.0,
-      "impressions_delta": 68.0,
-      "ctr": 0.006329,
-      "position": 9.76,
-      "query_page_rows": 73,
+      "impressions": 162.0,
+      "previous_impressions": 93.0,
+      "impressions_delta": 69.0,
+      "ctr": 0.006173,
+      "position": 9.46,
+      "query_page_rows": 76,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
           "path": "https://hillspringsacademy.sc.ke/sitemap.xml",
           "last_submitted": "2026-11-15T14:53:43.783Z",
-          "last_downloaded": "2026-12-04T06:59:18.395Z",
+          "last_downloaded": "2026-12-13T06:41:58.885Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1372,29 +1366,11 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
           "user_canonical": null,
-          "last_crawl_time": "2026-11-20T19:29:22Z",
+          "last_crawl_time": "2026-12-13T10:15:40Z",
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/reading-materials"
           ],
           "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-11-24T15:37:23Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1408,11 +1384,29 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-09T09:19:44Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/enquire",
-            "https://hillspringsacademy.sc.ke/reading-materials",
-            "https://hillspringsacademy.sc.ke/terms",
-            "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/privacy"
+            "https://hillspringsacademy.sc.ke/blog/why-play-matters-in-early-learning",
+            "https://hillspringsacademy.sc.ke/refund-policy",
+            "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+            "https://hillspringsacademy.sc.ke/apply",
+            "https://hillspringsacademy.sc.ke/enquire"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-13T12:54:19Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
           ],
           "sitemap_urls": [
             "https://hillspringsacademy.sc.ke/sitemap.xml"
@@ -1446,18 +1440,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 17.0,
+      "impressions": 19.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 17.0,
+      "impressions_delta": 19.0,
       "ctr": 0.0,
-      "position": 66.41,
+      "position": 67.79,
       "query_page_rows": 6,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-12T09:47:50.405Z",
+          "last_downloaded": "2026-12-13T10:20:56.102Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1494,9 +1488,7 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:accaforge.co.ke",
