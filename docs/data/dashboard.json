@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:27:58.556277+00:00",
+  "generated_at": "2026-12-22T14:05:19.341035+00:00",
   "period": {
-    "start": "2026-11-21",
-    "end": "2026-12-18"
+    "start": "2026-11-22",
+    "end": "2026-12-19"
   },
   "comparison_period": {
-    "start": "2026-10-24",
-    "end": "2026-11-20"
+    "start": "2026-10-25",
+    "end": "2026-11-21"
   },
   "summary": {
     "properties_discovered": 18,
     "properties_collected": 11,
     "properties_with_errors": 7,
     "clicks": 1.0,
-    "previous_clicks": 13.0,
-    "impressions": 263.0,
-    "previous_impressions": 174.0,
+    "previous_clicks": 8.0,
+    "impressions": 268.0,
+    "previous_impressions": 161.0,
     "sitemap_errors": 1,
     "sitemap_warnings": 0,
-    "sitemap_submitted_urls": 698,
+    "sitemap_submitted_urls": 699,
     "sitemap_indexed_urls": 0,
     "inspected_urls": 10,
     "not_indexed_urls": 0
@@ -33,12 +33,12 @@
       "clicks": 1.0,
       "previous_clicks": 5.0,
       "clicks_delta": -4.0,
-      "impressions": 226.0,
-      "previous_impressions": 119.0,
-      "impressions_delta": 107.0,
-      "ctr": 0.004425,
-      "position": 7.85,
-      "query_page_rows": 109,
+      "impressions": 230.0,
+      "previous_impressions": 122.0,
+      "impressions_delta": 108.0,
+      "ctr": 0.004348,
+      "position": 7.86,
+      "query_page_rows": 110,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -90,27 +90,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-19T08:46:29Z",
           "referring_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap",
             "https://hillspringsacademy.sc.ke/academics",
             "https://hillspringsacademy.sc.ke/gallery",
             "https://hillspringsacademy.sc.ke/faq",
-            "https://hillspringsacademy.sc.ke/about",
-            "https://hillspringsacademy.sc.ke/contact"
+            "https://hillspringsacademy.sc.ke/about"
           ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/uniforms",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "last_crawl_time": "2026-12-09T21:20:15Z",
-          "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -130,6 +118,20 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/uniforms",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "last_crawl_time": "2026-12-18T05:26:56Z",
+          "referring_urls": [],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -142,9 +144,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -499,11 +499,11 @@
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
-      "previous_clicks": 8.0,
-      "clicks_delta": -8.0,
+      "previous_clicks": 3.0,
+      "clicks_delta": -3.0,
       "impressions": 0,
-      "previous_impressions": 55.0,
-      "impressions_delta": -55.0,
+      "previous_impressions": 39.0,
+      "impressions_delta": -39.0,
       "ctr": 0.0,
       "position": null,
       "query_page_rows": 0,
@@ -696,18 +696,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 37.0,
+      "impressions": 38.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 37.0,
+      "impressions_delta": 38.0,
       "ctr": 0.0,
-      "position": 59.05,
+      "position": 58.37,
       "query_page_rows": 14,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-20T06:42:30.318Z",
+          "last_downloaded": "2026-12-21T21:03:42.322Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -715,7 +715,7 @@
           "contents": [
             {
               "type": "web",
-              "submitted": "54",
+              "submitted": "55",
               "indexed": "0"
             }
           ]
@@ -725,7 +725,7 @@
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 54,
+      "sitemap_submitted_urls": 55,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 5,
       "not_indexed_urls": 0,
@@ -744,7 +744,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -756,10 +758,24 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://accaforge.co.ke/sure-tips",
           "user_canonical": "https://accaforge.co.ke/sure-tips",
-          "last_crawl_time": "2026-11-30T13:19:07Z",
+          "last_crawl_time": "2026-12-22T10:51:08Z",
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "last_crawl_time": "2026-12-18T16:46:56Z",
+          "referring_urls": [],
           "sitemap_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ]
@@ -778,22 +794,6 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
-          "referring_urls": [],
           "sitemap_urls": []
         },
         {
@@ -810,7 +810,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
@@ -887,12 +889,12 @@
       "clicks": 1.0,
       "previous_clicks": 5.0,
       "clicks_delta": -4.0,
-      "impressions": 226.0,
-      "previous_impressions": 119.0,
-      "impressions_delta": 107.0,
-      "ctr": 0.004425,
-      "position": 7.85,
-      "query_page_rows": 109,
+      "impressions": 230.0,
+      "previous_impressions": 122.0,
+      "impressions_delta": 108.0,
+      "ctr": 0.004348,
+      "position": 7.86,
+      "query_page_rows": 110,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -944,27 +946,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-19T08:46:29Z",
           "referring_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap",
             "https://hillspringsacademy.sc.ke/academics",
             "https://hillspringsacademy.sc.ke/gallery",
             "https://hillspringsacademy.sc.ke/faq",
-            "https://hillspringsacademy.sc.ke/about",
-            "https://hillspringsacademy.sc.ke/contact"
+            "https://hillspringsacademy.sc.ke/about"
           ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/uniforms",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "last_crawl_time": "2026-12-09T21:20:15Z",
-          "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -984,6 +974,20 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/uniforms",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "last_crawl_time": "2026-12-18T05:26:56Z",
+          "referring_urls": [],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -996,9 +1000,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1030,18 +1032,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 37.0,
+      "impressions": 38.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 37.0,
+      "impressions_delta": 38.0,
       "ctr": 0.0,
-      "position": 59.05,
+      "position": 58.37,
       "query_page_rows": 14,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-20T06:42:30.318Z",
+          "last_downloaded": "2026-12-21T21:03:42.322Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1049,7 +1051,7 @@
           "contents": [
             {
               "type": "web",
-              "submitted": "54",
+              "submitted": "55",
               "indexed": "0"
             }
           ]
@@ -1059,7 +1061,7 @@
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 54,
+      "sitemap_submitted_urls": 55,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 5,
       "not_indexed_urls": 0,
@@ -1078,7 +1080,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -1090,10 +1094,24 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://accaforge.co.ke/sure-tips",
           "user_canonical": "https://accaforge.co.ke/sure-tips",
-          "last_crawl_time": "2026-11-30T13:19:07Z",
+          "last_crawl_time": "2026-12-22T10:51:08Z",
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "last_crawl_time": "2026-12-18T16:46:56Z",
+          "referring_urls": [],
           "sitemap_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ]
@@ -1112,22 +1130,6 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
-          "referring_urls": [],
           "sitemap_urls": []
         },
         {
@@ -1144,7 +1146,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
@@ -1160,18 +1164,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 37.0,
+      "impressions": 38.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 37.0,
+      "impressions_delta": 38.0,
       "ctr": 0.0,
-      "position": 59.05,
+      "position": 58.37,
       "query_page_rows": 14,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-20T06:42:30.318Z",
+          "last_downloaded": "2026-12-21T21:03:42.322Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1179,7 +1183,7 @@
           "contents": [
             {
               "type": "web",
-              "submitted": "54",
+              "submitted": "55",
               "indexed": "0"
             }
           ]
@@ -1189,7 +1193,7 @@
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 54,
+      "sitemap_submitted_urls": 55,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 5,
       "not_indexed_urls": 0,
@@ -1208,7 +1212,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -1220,10 +1226,24 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://accaforge.co.ke/sure-tips",
           "user_canonical": "https://accaforge.co.ke/sure-tips",
-          "last_crawl_time": "2026-11-30T13:19:07Z",
+          "last_crawl_time": "2026-12-22T10:51:08Z",
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "last_crawl_time": "2026-12-18T16:46:56Z",
+          "referring_urls": [],
           "sitemap_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ]
@@ -1242,22 +1262,6 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
-          "referring_urls": [],
           "sitemap_urls": []
         },
         {
@@ -1274,7 +1278,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
@@ -1288,12 +1294,12 @@
       "clicks": 1.0,
       "previous_clicks": 5.0,
       "clicks_delta": -4.0,
-      "impressions": 226.0,
-      "previous_impressions": 119.0,
-      "impressions_delta": 107.0,
-      "ctr": 0.004425,
-      "position": 7.85,
-      "query_page_rows": 109,
+      "impressions": 230.0,
+      "previous_impressions": 122.0,
+      "impressions_delta": 108.0,
+      "ctr": 0.004348,
+      "position": 7.86,
+      "query_page_rows": 110,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1345,27 +1351,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-19T08:46:29Z",
           "referring_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap",
             "https://hillspringsacademy.sc.ke/academics",
             "https://hillspringsacademy.sc.ke/gallery",
             "https://hillspringsacademy.sc.ke/faq",
-            "https://hillspringsacademy.sc.ke/about",
-            "https://hillspringsacademy.sc.ke/contact"
+            "https://hillspringsacademy.sc.ke/about"
           ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/uniforms",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "last_crawl_time": "2026-12-09T21:20:15Z",
-          "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1385,6 +1379,20 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/uniforms",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "last_crawl_time": "2026-12-18T05:26:56Z",
+          "referring_urls": [],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -1397,9 +1405,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1433,12 +1439,12 @@
       "clicks": 1.0,
       "previous_clicks": 5.0,
       "clicks_delta": -4.0,
-      "impressions": 226.0,
-      "previous_impressions": 119.0,
-      "impressions_delta": 107.0,
-      "ctr": 0.004425,
-      "position": 7.85,
-      "query_page_rows": 109,
+      "impressions": 230.0,
+      "previous_impressions": 122.0,
+      "impressions_delta": 108.0,
+      "ctr": 0.004348,
+      "position": 7.86,
+      "query_page_rows": 110,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1490,27 +1496,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-19T08:46:29Z",
           "referring_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap",
             "https://hillspringsacademy.sc.ke/academics",
             "https://hillspringsacademy.sc.ke/gallery",
             "https://hillspringsacademy.sc.ke/faq",
-            "https://hillspringsacademy.sc.ke/about",
-            "https://hillspringsacademy.sc.ke/contact"
+            "https://hillspringsacademy.sc.ke/about"
           ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/uniforms",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
-          "last_crawl_time": "2026-12-09T21:20:15Z",
-          "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1530,6 +1524,20 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/uniforms",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "user_canonical": "https://hillspringsacademy.sc.ke/uniforms",
+          "last_crawl_time": "2026-12-18T05:26:56Z",
+          "referring_urls": [],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -1542,9 +1550,7 @@
           "referring_urls": [
             "https://hillspringsacademy.sc.ke/"
           ],
-          "sitemap_urls": [
-            "https://hillspringsacademy.sc.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1576,18 +1582,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 37.0,
+      "impressions": 38.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 37.0,
+      "impressions_delta": 38.0,
       "ctr": 0.0,
-      "position": 59.05,
+      "position": 58.37,
       "query_page_rows": 14,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-20T06:42:30.318Z",
+          "last_downloaded": "2026-12-21T21:03:42.322Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1595,7 +1601,7 @@
           "contents": [
             {
               "type": "web",
-              "submitted": "54",
+              "submitted": "55",
               "indexed": "0"
             }
           ]
@@ -1605,7 +1611,7 @@
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 54,
+      "sitemap_submitted_urls": 55,
       "sitemap_indexed_urls": 0,
       "inspected_urls": 5,
       "not_indexed_urls": 0,
@@ -1624,7 +1630,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -1636,10 +1644,24 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://accaforge.co.ke/sure-tips",
           "user_canonical": "https://accaforge.co.ke/sure-tips",
-          "last_crawl_time": "2026-11-30T13:19:07Z",
+          "last_crawl_time": "2026-12-22T10:51:08Z",
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "last_crawl_time": "2026-12-18T16:46:56Z",
+          "referring_urls": [],
           "sitemap_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ]
@@ -1658,22 +1680,6 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
-          "referring_urls": [],
           "sitemap_urls": []
         },
         {
@@ -1690,7 +1696,9 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         }
       ],
       "collection_error": null,
