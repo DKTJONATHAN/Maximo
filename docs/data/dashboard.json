@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T14:24:05.424024+00:00",
+  "generated_at": "2026-12-31T14:35:48.283403+00:00",
   "period": {
-    "start": "2026-11-30",
-    "end": "2026-12-27"
+    "start": "2026-12-01",
+    "end": "2026-12-28"
   },
   "comparison_period": {
-    "start": "2026-11-02",
-    "end": "2026-11-29"
+    "start": "2026-11-03",
+    "end": "2026-11-30"
   },
   "summary": {
     "properties_discovered": 18,
@@ -15,8 +15,8 @@
     "properties_with_errors": 7,
     "clicks": 1.0,
     "previous_clicks": 1.0,
-    "impressions": 332.0,
-    "previous_impressions": 146.0,
+    "impressions": 335.0,
+    "previous_impressions": 152.0,
     "sitemap_errors": 1,
     "sitemap_warnings": 0,
     "sitemap_submitted_urls": 705,
@@ -26,268 +26,8 @@
   },
   "properties": [
     {
-      "property": "sc-domain:accaforge.co.ke",
-      "host": "accaforge.co.ke",
-      "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
-      "previous_clicks": 0.0,
-      "clicks_delta": 0.0,
-      "impressions": 68.0,
-      "previous_impressions": 0.0,
-      "impressions_delta": 68.0,
-      "ctr": 0.0,
-      "position": 48.65,
-      "query_page_rows": 17,
-      "sitemaps": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "path": "https://accaforge.co.ke/sitemap.xml",
-          "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-29T17:38:39.351Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "61",
-              "indexed": "0"
-            }
-          ]
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 61,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 5,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/guides/football-1x2-market",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
-          "user_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
-          "last_crawl_time": "2026-12-18T09:41:57Z",
-          "referring_urls": [],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
-          "referring_urls": [],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/accumulator-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "last_crawl_time": "2026-12-28T18:11:53Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/sure-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/sure-tips",
-          "user_canonical": "https://accaforge.co.ke/sure-tips",
-          "last_crawl_time": "2026-12-22T10:51:08Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "last_crawl_time": "2026-12-18T18:35:16Z",
-          "referring_urls": [],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "https://zandani.co.ke/",
-      "host": "zandani.co.ke",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://zandani.co.ke/",
-          "path": "https://zandani.co.ke/sitemap.xml",
-          "last_submitted": "2026-12-06T06:22:43.554Z",
-          "last_downloaded": "2026-12-06T06:22:44.092Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "291",
-              "indexed": "0"
-            },
-            {
-              "type": "image",
-              "submitted": "20",
-              "indexed": "0"
-            }
-          ]
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 311,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "https://wirapoint.eu.cc/",
-      "host": "wirapoint.eu.cc",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://wirapoint.eu.cc/",
-          "path": "https://wirapoint.eu.cc/sitemap.xml",
-          "last_submitted": "2026-11-20T08:52:20.582Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        },
-        {
-          "property": "https://wirapoint.eu.cc/",
-          "path": "https://wirapoint.eu.cc/sitemap-blog.xml",
-          "last_submitted": "2026-11-19T15:08:58.051Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "https://www.jonathanmwaniki.co.ke/",
-      "host": "www.jonathanmwaniki.co.ke",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://www.jonathanmwaniki.co.ke/",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
-      "historical_error": null
-    },
-    {
-      "property": "https://accaforge.zandani.co.ke/",
-      "host": "accaforge.zandani.co.ke",
+      "property": "https://www.zandani.co.ke/",
+      "host": "www.zandani.co.ke",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -340,6 +80,45 @@
       "historical_error": null
     },
     {
+      "property": "https://wirapoint.pages.dev/",
+      "host": "wirapoint.pages.dev",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://wirapoint.pages.dev/",
+          "path": "https://wirapoint.pages.dev/sitemap.xml",
+          "last_submitted": "2026-11-19T12:11:40.228Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
       "property": "https://mauamarketplace.pages.dev/",
       "host": "mauamarketplace.pages.dev",
       "permission_level": "siteUnverifiedUser",
@@ -374,40 +153,6 @@
       "historical_error": null
     },
     {
-      "property": "sc-domain:accaforge.eu.cc",
-      "host": "accaforge.eu.cc",
-      "permission_level": "siteUnverifiedUser",
-      "health": "access_error",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "sc-domain:accaforge.eu.cc",
-          "errors": 0,
-          "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]"
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]",
-      "historical_error": null
-    },
-    {
       "property": "sc-domain:hillspringsacademy.sc.ke",
       "host": "hillspringsacademy.sc.ke",
       "permission_level": "siteOwner",
@@ -415,12 +160,12 @@
       "clicks": 1.0,
       "previous_clicks": 1.0,
       "clicks_delta": 0.0,
-      "impressions": 264.0,
-      "previous_impressions": 137.0,
-      "impressions_delta": 127.0,
-      "ctr": 0.003788,
-      "position": 7.72,
-      "query_page_rows": 104,
+      "impressions": 263.0,
+      "previous_impressions": 143.0,
+      "impressions_delta": 120.0,
+      "ctr": 0.003802,
+      "position": 7.59,
+      "query_page_rows": 103,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -472,13 +217,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-29T10:14:27Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/uniforms",
-            "https://hillspringsacademy.sc.ke/academics",
-            "https://hillspringsacademy.sc.ke/blog/reading-together-builds-confident-learners",
+            "https://hillspringsacademy.sc.ke/about",
             "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/reading-materials"
+            "https://hillspringsacademy.sc.ke/signup",
+            "https://hillspringsacademy.sc.ke/enquire",
+            "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -498,22 +245,6 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-12-13T12:54:19Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -528,6 +259,24 @@
             "https://hillspringsacademy.sc.ke/reading-materials"
           ],
           "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-31T01:50:14Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -554,47 +303,8 @@
       "historical_error": null
     },
     {
-      "property": "https://wirapoint.pages.dev/",
-      "host": "wirapoint.pages.dev",
-      "permission_level": "siteOwner",
-      "health": "no_search_data",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
-      "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
-      "sitemaps": [
-        {
-          "property": "https://wirapoint.pages.dev/",
-          "path": "https://wirapoint.pages.dev/sitemap.xml",
-          "last_submitted": "2026-11-19T12:11:40.228Z",
-          "last_downloaded": null,
-          "is_pending": true,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": []
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
-      "not_indexed_urls": 0,
-      "indexing": [],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
-      "property": "http://www.jonathanmwaniki.co.ke/",
-      "host": "www.jonathanmwaniki.co.ke",
+      "property": "http://jonathanmwaniki.co.ke/",
+      "host": "jonathanmwaniki.co.ke",
       "permission_level": "siteUnverifiedUser",
       "health": "access_error",
       "clicks": 0,
@@ -608,7 +318,7 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "http://www.jonathanmwaniki.co.ke/",
+          "property": "http://jonathanmwaniki.co.ke/",
           "errors": 0,
           "warnings": 0,
           "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
@@ -627,8 +337,110 @@
       "historical_error": null
     },
     {
-      "property": "https://www.zandani.co.ke/",
-      "host": "www.zandani.co.ke",
+      "property": "sc-creator-profile:youtube.com/channel/6m2zz3jkl0l0rfdznb1loa",
+      "host": "sc-creator-profile:youtube.com/channel/6m2zz3jkl0l0rfdznb1loa",
+      "permission_level": "siteOwner",
+      "health": "needs_attention",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "sc-creator-profile:youtube.com/channel/6m2zz3jkl0l0rfdznb1loa",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 400 (reason=badRequest): Request contains an invalid argument."
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:mauamarketplace.pages.dev",
+      "host": "mauamarketplace.pages.dev",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "sc-domain:mauamarketplace.pages.dev",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "https://www.jonathanmwaniki.co.ke/",
+      "host": "www.jonathanmwaniki.co.ke",
+      "permission_level": "siteUnverifiedUser",
+      "health": "access_error",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://www.jonathanmwaniki.co.ke/",
+          "errors": 0,
+          "warnings": 0,
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 1,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "historical_error": null
+    },
+    {
+      "property": "https://wirapoint.eu.cc/",
+      "host": "wirapoint.eu.cc",
       "permission_level": "siteOwner",
       "health": "no_search_data",
       "clicks": 0,
@@ -640,7 +452,30 @@
       "ctr": 0.0,
       "position": null,
       "query_page_rows": 0,
-      "sitemaps": [],
+      "sitemaps": [
+        {
+          "property": "https://wirapoint.eu.cc/",
+          "path": "https://wirapoint.eu.cc/sitemap.xml",
+          "last_submitted": "2026-11-20T08:52:20.582Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        },
+        {
+          "property": "https://wirapoint.eu.cc/",
+          "path": "https://wirapoint.eu.cc/sitemap-blog.xml",
+          "last_submitted": "2026-11-19T15:08:58.051Z",
+          "last_downloaded": null,
+          "is_pending": true,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": []
+        }
+      ],
       "sitemap_errors": 0,
       "sitemap_warnings": 0,
       "sitemap_fetch_errors": 0,
@@ -704,8 +539,85 @@
       "historical_error": null
     },
     {
-      "property": "http://jonathanmwaniki.co.ke/",
-      "host": "jonathanmwaniki.co.ke",
+      "property": "https://accaforge.zandani.co.ke/",
+      "host": "accaforge.zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 0,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "https://zandani.co.ke/",
+      "host": "zandani.co.ke",
+      "permission_level": "siteOwner",
+      "health": "no_search_data",
+      "clicks": 0,
+      "previous_clicks": 0,
+      "clicks_delta": 0,
+      "impressions": 0,
+      "previous_impressions": 0,
+      "impressions_delta": 0,
+      "ctr": 0.0,
+      "position": null,
+      "query_page_rows": 0,
+      "sitemaps": [
+        {
+          "property": "https://zandani.co.ke/",
+          "path": "https://zandani.co.ke/sitemap.xml",
+          "last_submitted": "2026-12-06T06:22:43.554Z",
+          "last_downloaded": "2026-12-06T06:22:44.092Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "291",
+              "indexed": "0"
+            },
+            {
+              "type": "image",
+              "submitted": "20",
+              "indexed": "0"
+            }
+          ]
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 311,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 0,
+      "not_indexed_urls": 0,
+      "indexing": [],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:accaforge.eu.cc",
+      "host": "accaforge.eu.cc",
       "permission_level": "siteUnverifiedUser",
       "health": "access_error",
       "clicks": 0,
@@ -719,10 +631,10 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "http://jonathanmwaniki.co.ke/",
+          "property": "sc-domain:accaforge.eu.cc",
           "errors": 0,
           "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]"
         }
       ],
       "sitemap_errors": 0,
@@ -734,7 +646,7 @@
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:accaforge.eu.cc'. See also: [URL]",
       "historical_error": null
     },
     {
@@ -811,8 +723,8 @@
       "historical_error": null
     },
     {
-      "property": "sc-domain:mauamarketplace.pages.dev",
-      "host": "mauamarketplace.pages.dev",
+      "property": "http://www.jonathanmwaniki.co.ke/",
+      "host": "www.jonathanmwaniki.co.ke",
       "permission_level": "siteUnverifiedUser",
       "health": "access_error",
       "clicks": 0,
@@ -826,10 +738,10 @@
       "query_page_rows": 0,
       "sitemaps": [
         {
-          "property": "sc-domain:mauamarketplace.pages.dev",
+          "property": "http://www.jonathanmwaniki.co.ke/",
           "errors": 0,
           "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]"
+          "error": "RuntimeError: Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]"
         }
       ],
       "sitemap_errors": 0,
@@ -841,40 +753,132 @@
       "inspected_urls": 0,
       "not_indexed_urls": 0,
       "indexing": [],
-      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site 'sc-domain:mauamarketplace.pages.dev'. See also: [URL]",
+      "collection_error": "Search Console API returned HTTP 403 (reason=forbidden): User does not have sufficient permission for site '[URL] See also: [URL]",
       "historical_error": null
     },
     {
-      "property": "sc-creator-profile:youtube.com/channel/6m2zz3jkl0l0rfdznb1loa",
-      "host": "sc-creator-profile:youtube.com/channel/6m2zz3jkl0l0rfdznb1loa",
+      "property": "sc-domain:accaforge.co.ke",
+      "host": "accaforge.co.ke",
       "permission_level": "siteOwner",
-      "health": "needs_attention",
-      "clicks": 0,
-      "previous_clicks": 0,
-      "clicks_delta": 0,
-      "impressions": 0,
-      "previous_impressions": 0,
-      "impressions_delta": 0,
+      "health": "healthy",
+      "clicks": 0.0,
+      "previous_clicks": 0.0,
+      "clicks_delta": 0.0,
+      "impressions": 72.0,
+      "previous_impressions": 0.0,
+      "impressions_delta": 72.0,
       "ctr": 0.0,
-      "position": null,
-      "query_page_rows": 0,
+      "position": 47.15,
+      "query_page_rows": 19,
       "sitemaps": [
         {
-          "property": "sc-creator-profile:youtube.com/channel/6m2zz3jkl0l0rfdznb1loa",
+          "property": "sc-domain:accaforge.co.ke",
+          "path": "https://accaforge.co.ke/sitemap.xml",
+          "last_submitted": "2026-11-25T17:58:47.439Z",
+          "last_downloaded": "2026-12-30T23:20:09.081Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
           "errors": 0,
           "warnings": 0,
-          "error": "RuntimeError: Search Console API returned HTTP 400 (reason=badRequest): Request contains an invalid argument."
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "61",
+              "indexed": "0"
+            }
+          ]
         }
       ],
       "sitemap_errors": 0,
       "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 1,
+      "sitemap_fetch_errors": 0,
       "inspection_errors": 0,
-      "sitemap_submitted_urls": 0,
+      "sitemap_submitted_urls": 61,
       "sitemap_indexed_urls": 0,
-      "inspected_urls": 0,
+      "inspected_urls": 5,
       "not_indexed_urls": 0,
-      "indexing": [],
+      "indexing": [
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/guides/football-1x2-market",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
+          "user_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
+          "last_crawl_time": "2026-12-18T09:41:57Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "last_crawl_time": "2026-12-28T21:56:56Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/accumulator-tips",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "last_crawl_time": "2026-12-28T18:11:53Z",
+          "referring_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/sure-tips",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/sure-tips",
+          "user_canonical": "https://accaforge.co.ke/sure-tips",
+          "last_crawl_time": "2026-12-22T10:51:08Z",
+          "referring_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "last_crawl_time": "2026-12-21T04:46:55Z",
+          "referring_urls": [],
+          "sitemap_urls": []
+        }
+      ],
       "collection_error": null,
       "historical_error": null
     }
@@ -888,12 +892,12 @@
       "clicks": 1.0,
       "previous_clicks": 1.0,
       "clicks_delta": 0.0,
-      "impressions": 264.0,
-      "previous_impressions": 137.0,
-      "impressions_delta": 127.0,
-      "ctr": 0.003788,
-      "position": 7.72,
-      "query_page_rows": 104,
+      "impressions": 263.0,
+      "previous_impressions": 143.0,
+      "impressions_delta": 120.0,
+      "ctr": 0.003802,
+      "position": 7.59,
+      "query_page_rows": 103,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -945,13 +949,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-29T10:14:27Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/uniforms",
-            "https://hillspringsacademy.sc.ke/academics",
-            "https://hillspringsacademy.sc.ke/blog/reading-together-builds-confident-learners",
+            "https://hillspringsacademy.sc.ke/about",
             "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/reading-materials"
+            "https://hillspringsacademy.sc.ke/signup",
+            "https://hillspringsacademy.sc.ke/enquire",
+            "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -971,22 +977,6 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-12-13T12:54:19Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/reading-material/SST%20GRADE%204%20NOTES..pdf",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -1001,6 +991,24 @@
             "https://hillspringsacademy.sc.ke/reading-materials"
           ],
           "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-31T01:50:14Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1034,18 +1042,18 @@
       "clicks": 0.0,
       "previous_clicks": 0.0,
       "clicks_delta": 0.0,
-      "impressions": 68.0,
+      "impressions": 72.0,
       "previous_impressions": 0.0,
-      "impressions_delta": 68.0,
+      "impressions_delta": 72.0,
       "ctr": 0.0,
-      "position": 48.65,
-      "query_page_rows": 17,
+      "position": 47.15,
+      "query_page_rows": 19,
       "sitemaps": [
         {
           "property": "sc-domain:accaforge.co.ke",
           "path": "https://accaforge.co.ke/sitemap.xml",
           "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-29T17:38:39.351Z",
+          "last_downloaded": "2026-12-30T23:20:09.081Z",
           "is_pending": false,
           "is_sitemap_index": false,
           "errors": 0,
@@ -1094,9 +1102,11 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
           "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
+          "last_crawl_time": "2026-12-28T21:56:56Z",
           "referring_urls": [],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -1130,9 +1140,7 @@
           "referring_urls": [
             "https://accaforge.co.ke/sitemap.xml"
           ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
+          "sitemap_urls": []
         },
         {
           "property": "sc-domain:accaforge.co.ke",
@@ -1144,7 +1152,7 @@
           "page_fetch_state": "SUCCESSFUL",
           "google_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
           "user_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "last_crawl_time": "2026-12-18T18:35:16Z",
+          "last_crawl_time": "2026-12-21T04:46:55Z",
           "referring_urls": [],
           "sitemap_urls": []
         }
@@ -1155,132 +1163,6 @@
   ],
   "biggest_gainers": [
     {
-      "property": "sc-domain:accaforge.co.ke",
-      "host": "accaforge.co.ke",
-      "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
-      "previous_clicks": 0.0,
-      "clicks_delta": 0.0,
-      "impressions": 68.0,
-      "previous_impressions": 0.0,
-      "impressions_delta": 68.0,
-      "ctr": 0.0,
-      "position": 48.65,
-      "query_page_rows": 17,
-      "sitemaps": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "path": "https://accaforge.co.ke/sitemap.xml",
-          "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-29T17:38:39.351Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "61",
-              "indexed": "0"
-            }
-          ]
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 61,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 5,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/guides/football-1x2-market",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
-          "user_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
-          "last_crawl_time": "2026-12-18T09:41:57Z",
-          "referring_urls": [],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
-          "referring_urls": [],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/accumulator-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "last_crawl_time": "2026-12-28T18:11:53Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/sure-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/sure-tips",
-          "user_canonical": "https://accaforge.co.ke/sure-tips",
-          "last_crawl_time": "2026-12-22T10:51:08Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "last_crawl_time": "2026-12-18T18:35:16Z",
-          "referring_urls": [],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
       "property": "sc-domain:hillspringsacademy.sc.ke",
       "host": "hillspringsacademy.sc.ke",
       "permission_level": "siteOwner",
@@ -1288,12 +1170,12 @@
       "clicks": 1.0,
       "previous_clicks": 1.0,
       "clicks_delta": 0.0,
-      "impressions": 264.0,
-      "previous_impressions": 137.0,
-      "impressions_delta": 127.0,
-      "ctr": 0.003788,
-      "position": 7.72,
-      "query_page_rows": 104,
+      "impressions": 263.0,
+      "previous_impressions": 143.0,
+      "impressions_delta": 120.0,
+      "ctr": 0.003802,
+      "position": 7.59,
+      "query_page_rows": 103,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1345,13 +1227,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-29T10:14:27Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/uniforms",
-            "https://hillspringsacademy.sc.ke/academics",
-            "https://hillspringsacademy.sc.ke/blog/reading-together-builds-confident-learners",
+            "https://hillspringsacademy.sc.ke/about",
             "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/reading-materials"
+            "https://hillspringsacademy.sc.ke/signup",
+            "https://hillspringsacademy.sc.ke/enquire",
+            "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1368,22 +1252,6 @@
           "sitemap_urls": [
             "https://hillspringsacademy.sc.ke/sitemap.xml"
           ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-12-13T12:54:19Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1404,6 +1272,24 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-31T01:50:14Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/about",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -1421,6 +1307,132 @@
           "sitemap_urls": [
             "https://hillspringsacademy.sc.ke/sitemap.xml"
           ]
+        }
+      ],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:accaforge.co.ke",
+      "host": "accaforge.co.ke",
+      "permission_level": "siteOwner",
+      "health": "healthy",
+      "clicks": 0.0,
+      "previous_clicks": 0.0,
+      "clicks_delta": 0.0,
+      "impressions": 72.0,
+      "previous_impressions": 0.0,
+      "impressions_delta": 72.0,
+      "ctr": 0.0,
+      "position": 47.15,
+      "query_page_rows": 19,
+      "sitemaps": [
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "path": "https://accaforge.co.ke/sitemap.xml",
+          "last_submitted": "2026-11-25T17:58:47.439Z",
+          "last_downloaded": "2026-12-30T23:20:09.081Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "61",
+              "indexed": "0"
+            }
+          ]
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 61,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 5,
+      "not_indexed_urls": 0,
+      "indexing": [
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/guides/football-1x2-market",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
+          "user_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
+          "last_crawl_time": "2026-12-18T09:41:57Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "last_crawl_time": "2026-12-28T21:56:56Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/accumulator-tips",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "last_crawl_time": "2026-12-28T18:11:53Z",
+          "referring_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/sure-tips",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/sure-tips",
+          "user_canonical": "https://accaforge.co.ke/sure-tips",
+          "last_crawl_time": "2026-12-22T10:51:08Z",
+          "referring_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "last_crawl_time": "2026-12-21T04:46:55Z",
+          "referring_urls": [],
+          "sitemap_urls": []
         }
       ],
       "collection_error": null,
@@ -1429,132 +1441,6 @@
   ],
   "biggest_decliners": [
     {
-      "property": "sc-domain:accaforge.co.ke",
-      "host": "accaforge.co.ke",
-      "permission_level": "siteOwner",
-      "health": "healthy",
-      "clicks": 0.0,
-      "previous_clicks": 0.0,
-      "clicks_delta": 0.0,
-      "impressions": 68.0,
-      "previous_impressions": 0.0,
-      "impressions_delta": 68.0,
-      "ctr": 0.0,
-      "position": 48.65,
-      "query_page_rows": 17,
-      "sitemaps": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "path": "https://accaforge.co.ke/sitemap.xml",
-          "last_submitted": "2026-11-25T17:58:47.439Z",
-          "last_downloaded": "2026-12-29T17:38:39.351Z",
-          "is_pending": false,
-          "is_sitemap_index": false,
-          "errors": 0,
-          "warnings": 0,
-          "contents": [
-            {
-              "type": "web",
-              "submitted": "61",
-              "indexed": "0"
-            }
-          ]
-        }
-      ],
-      "sitemap_errors": 0,
-      "sitemap_warnings": 0,
-      "sitemap_fetch_errors": 0,
-      "inspection_errors": 0,
-      "sitemap_submitted_urls": 61,
-      "sitemap_indexed_urls": 0,
-      "inspected_urls": 5,
-      "not_indexed_urls": 0,
-      "indexing": [
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/guides/football-1x2-market",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
-          "user_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
-          "last_crawl_time": "2026-12-18T09:41:57Z",
-          "referring_urls": [],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
-          "last_crawl_time": "2026-12-18T16:46:56Z",
-          "referring_urls": [],
-          "sitemap_urls": []
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/accumulator-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
-          "last_crawl_time": "2026-12-28T18:11:53Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/sure-tips",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/sure-tips",
-          "user_canonical": "https://accaforge.co.ke/sure-tips",
-          "last_crawl_time": "2026-12-22T10:51:08Z",
-          "referring_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ],
-          "sitemap_urls": [
-            "https://accaforge.co.ke/sitemap.xml"
-          ]
-        },
-        {
-          "property": "sc-domain:accaforge.co.ke",
-          "url": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "user_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
-          "last_crawl_time": "2026-12-18T18:35:16Z",
-          "referring_urls": [],
-          "sitemap_urls": []
-        }
-      ],
-      "collection_error": null,
-      "historical_error": null
-    },
-    {
       "property": "sc-domain:hillspringsacademy.sc.ke",
       "host": "hillspringsacademy.sc.ke",
       "permission_level": "siteOwner",
@@ -1562,12 +1448,12 @@
       "clicks": 1.0,
       "previous_clicks": 1.0,
       "clicks_delta": 0.0,
-      "impressions": 264.0,
-      "previous_impressions": 137.0,
-      "impressions_delta": 127.0,
-      "ctr": 0.003788,
-      "position": 7.72,
-      "query_page_rows": 104,
+      "impressions": 263.0,
+      "previous_impressions": 143.0,
+      "impressions_delta": 120.0,
+      "ctr": 0.003802,
+      "position": 7.59,
+      "query_page_rows": 103,
       "sitemaps": [
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1619,13 +1505,15 @@
           "user_canonical": "https://hillspringsacademy.sc.ke/",
           "last_crawl_time": "2026-12-29T10:14:27Z",
           "referring_urls": [
-            "https://hillspringsacademy.sc.ke/uniforms",
-            "https://hillspringsacademy.sc.ke/academics",
-            "https://hillspringsacademy.sc.ke/blog/reading-together-builds-confident-learners",
+            "https://hillspringsacademy.sc.ke/about",
             "https://hillspringsacademy.sc.ke/contact",
-            "https://hillspringsacademy.sc.ke/reading-materials"
+            "https://hillspringsacademy.sc.ke/signup",
+            "https://hillspringsacademy.sc.ke/enquire",
+            "https://hillspringsacademy.sc.ke/apply"
           ],
-          "sitemap_urls": []
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1642,22 +1530,6 @@
           "sitemap_urls": [
             "https://hillspringsacademy.sc.ke/sitemap.xml"
           ]
-        },
-        {
-          "property": "sc-domain:hillspringsacademy.sc.ke",
-          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "status": "PASS",
-          "coverage_state": "Submitted and indexed",
-          "indexing_state": "INDEXING_ALLOWED",
-          "robots_txt_state": "ALLOWED",
-          "page_fetch_state": "SUCCESSFUL",
-          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
-          "last_crawl_time": "2026-12-13T12:54:19Z",
-          "referring_urls": [
-            "https://hillspringsacademy.sc.ke/"
-          ],
-          "sitemap_urls": []
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
@@ -1678,6 +1550,24 @@
         },
         {
           "property": "sc-domain:hillspringsacademy.sc.ke",
+          "url": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "user_canonical": "https://hillspringsacademy.sc.ke/blog/helping-children-build-healthy-study-habits",
+          "last_crawl_time": "2026-12-31T01:50:14Z",
+          "referring_urls": [
+            "https://hillspringsacademy.sc.ke/"
+          ],
+          "sitemap_urls": [
+            "https://hillspringsacademy.sc.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:hillspringsacademy.sc.ke",
           "url": "https://hillspringsacademy.sc.ke/about",
           "status": "PASS",
           "coverage_state": "Submitted and indexed",
@@ -1695,6 +1585,132 @@
           "sitemap_urls": [
             "https://hillspringsacademy.sc.ke/sitemap.xml"
           ]
+        }
+      ],
+      "collection_error": null,
+      "historical_error": null
+    },
+    {
+      "property": "sc-domain:accaforge.co.ke",
+      "host": "accaforge.co.ke",
+      "permission_level": "siteOwner",
+      "health": "healthy",
+      "clicks": 0.0,
+      "previous_clicks": 0.0,
+      "clicks_delta": 0.0,
+      "impressions": 72.0,
+      "previous_impressions": 0.0,
+      "impressions_delta": 72.0,
+      "ctr": 0.0,
+      "position": 47.15,
+      "query_page_rows": 19,
+      "sitemaps": [
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "path": "https://accaforge.co.ke/sitemap.xml",
+          "last_submitted": "2026-11-25T17:58:47.439Z",
+          "last_downloaded": "2026-12-30T23:20:09.081Z",
+          "is_pending": false,
+          "is_sitemap_index": false,
+          "errors": 0,
+          "warnings": 0,
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "61",
+              "indexed": "0"
+            }
+          ]
+        }
+      ],
+      "sitemap_errors": 0,
+      "sitemap_warnings": 0,
+      "sitemap_fetch_errors": 0,
+      "inspection_errors": 0,
+      "sitemap_submitted_urls": 61,
+      "sitemap_indexed_urls": 0,
+      "inspected_urls": 5,
+      "not_indexed_urls": 0,
+      "indexing": [
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/guides/football-1x2-market",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
+          "user_canonical": "https://accaforge.co.ke/guides/football-1x2-market",
+          "last_crawl_time": "2026-12-18T09:41:57Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/champions-league-predictions",
+          "last_crawl_time": "2026-12-28T21:56:56Z",
+          "referring_urls": [],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/accumulator-tips",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "user_canonical": "https://accaforge.co.ke/accumulator-tips",
+          "last_crawl_time": "2026-12-28T18:11:53Z",
+          "referring_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ]
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/sure-tips",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/sure-tips",
+          "user_canonical": "https://accaforge.co.ke/sure-tips",
+          "last_crawl_time": "2026-12-22T10:51:08Z",
+          "referring_urls": [
+            "https://accaforge.co.ke/sitemap.xml"
+          ],
+          "sitemap_urls": []
+        },
+        {
+          "property": "sc-domain:accaforge.co.ke",
+          "url": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "status": "PASS",
+          "coverage_state": "Submitted and indexed",
+          "indexing_state": "INDEXING_ALLOWED",
+          "robots_txt_state": "ALLOWED",
+          "page_fetch_state": "SUCCESSFUL",
+          "google_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "user_canonical": "https://accaforge.co.ke/competitions/europa-league-predictions",
+          "last_crawl_time": "2026-12-21T04:46:55Z",
+          "referring_urls": [],
+          "sitemap_urls": []
         }
       ],
       "collection_error": null,
